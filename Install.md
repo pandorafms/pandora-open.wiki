@@ -6,9 +6,11 @@ Linux versions where this documentation has been tested: Ubuntu 24.04 and Rocky 
 
 ### Using docker
 
-``mkdir $HOME/pandora; cd $HOME/pandora``
-``curl -fSsL -O https://raw.githubusercontent.com/pandorafms/pandora-open/main/extra/docker/docker-compose.yml``
-``docker-compose -f docker-compose.yml up``
+```
+mkdir $HOME/pandora; cd $HOME/pandora
+curl -fSsL -O https://raw.githubusercontent.com/pandorafms/pandora-open/main/extra/docker/docker-compose.yml
+docker-compose -f docker-compose.yml up
+```
 
 By default it uses 8081/tcp port for Pandora Console
 
@@ -28,8 +30,10 @@ Traditional compilation from the source code repository on GitHub. This method m
 
 Clone the repository
 
-`git-lfs install`
-`git clone https://github.com/pandorafms/pandora-open.git` 
+<pre bash>
+git-lfs install
+git clone https://github.com/pandorafms/pandora-open.git
+</pre>
 
 From the root of the repository, run:
 
