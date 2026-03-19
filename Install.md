@@ -4,6 +4,14 @@ Pandora Open requires a minimum of 2GB of RAM and 10GB of disk space. It can be 
 
 Linux versions where this documentation has been tested: Ubuntu 24.04 and Rocky Linux 9.7. It will work on other Linux distributions and even on OpenBSD and derivatives, by adjusting the documentation for those environments. If you want to help us with scripts or code to port to other platforms, we are happy to welcome new members to the project.
 
+### Using docker
+
+``mkdir $HOME/pandora; cd $HOME/pandora``
+``curl -fSsL -O https://raw.githubusercontent.com/pandorafms/pandora-open/main/extra/docker/docker-compose.yml``
+``docker-compose -f docker-compose.yml up``
+
+By default it uses 8081/tcp port for Pandora Console
+
 ### From the GIT Repository
 
 Traditional compilation from the source code repository on GitHub. This method must be performed on a clean operating system installation. If you already have a running MySQL server or other packages installed with working software, it is better to do a "manual" installation.
