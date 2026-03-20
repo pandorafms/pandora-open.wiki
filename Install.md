@@ -9,7 +9,7 @@ Linux versions where this documentation has been tested: Ubuntu 24.04 and Rocky 
 ```
 mkdir $HOME/pandora; cd $HOME/pandora
 curl -fSsL -O https://raw.githubusercontent.com/pandorafms/pandora-open/main/extra/docker/docker-compose.yml
-docker-compose -f docker-compose.yml up
+docker compose -f docker-compose.yml up
 ```
 
 By default it uses 8081/tcp port for Pandora Console
