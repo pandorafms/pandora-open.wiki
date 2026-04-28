@@ -33,6 +33,7 @@ Clone the repository
 <pre bash>
 git-lfs install
 git clone https://github.com/pandorafms/pandora-open.git
+cd pandora-open
 </pre>
 
 From the root of the repository, run:
